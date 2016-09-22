@@ -14,4 +14,4 @@ The devlop branch will only contain code that is currently being worked on.
 
 Feature branches will sporadically appear and disappear like whales and flower pots in the sky as needed. When a feature branch is finished it will be merged with the devlop branch then deleted.
 
-Please see the Contributing page for more information.
+Please see the [Contributing](https://github.com/Programazing/Open-School-Library/wiki/Contributing) page for more information.
